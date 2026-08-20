@@ -4,3 +4,5 @@ scikit-learn
 xgboost
 imbalanced-learn
 joblib
+shap
+matplotlib
