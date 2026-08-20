@@ -1,0 +1,16 @@
+{
+  "feature_columns": [
+    "velocity_7d",
+    "velocity_30d",
+    "velocity_90d",
+    "dormancy_to_burst_ratio",
+    "time_of_day_entropy",
+    "pass_through_rate_48h",
+    "debit_credit_ratio",
+    "total_txn_count",
+    "total_credit_amount",
+    "total_debit_amount",
+    "avg_txn_amount"
+  ],
+  "threshold": 0.7368146181106567
+}
